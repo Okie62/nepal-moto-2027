@@ -63,6 +63,8 @@ footer a{color:#f2c9bd}
 @media (max-width:520px){main{padding:4px 16px 48px}.hero{min-height:56vh}}
 @media print{nav,.btn{display:none}.hero{min-height:auto;color:#000;background:none}.hero::before{display:none}}
 </style>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="map.css">
 </head>
 <body>
 
@@ -109,7 +111,9 @@ footer a{color:#f2c9bd}
 <section id="route">
   <h2>Day-by-day route</h2>
   <p class="small">Stops and descriptions are from the Hearts &amp; Tears tour page. The operator can change the order; distances are not published by them for this tour.</p>
-  <ol class="tl">
+  <div class="rm" data-src="route.geojson"></div>
+<noscript><p class="small">The interactive route map needs JavaScript. Route: Pokhara, Kalopani, Kagbeni, Ghami, Lo Manthang and back.</p></noscript>
+<ol class="tl">
     <li><div class="d">Day 1 · Sun Nov 7</div><h3>Pokhara</h3><p>Welcome to Pokhara. Relax by the lake, meet the riding team and your bike, evening tour briefing. No riding.</p></li>
     <li><div class="d">Day 2 · Mon Nov 8</div><h3>Pokhara → The Cliff</h3><p>A warm-up ride through busy traffic, along winding rivers and through villages, to get used to the bike before the mountains.</p></li>
     <li><div class="d">Day 3 · Tue Nov 9</div><h3>The Cliff → Kalopani</h3><p>North along the Kali Gandaki river, through villages and over suspension bridges.</p></li>
@@ -222,5 +226,7 @@ footer a{color:#f2c9bd}
   <div style="margin-top:8px">Sources: <a href="https://www.heartsandtears.com/upper-mustang" rel="noopener">Hearts &amp; Tears</a> · <a href="https://immigration.gov.np/en/page/tourist-visa" rel="noopener">Nepal Dept. of Immigration</a> · <a href="https://kathmandupost.com/money/2025/11/20/nepal-scraps-500-upper-mustang-trekking-fee-for-foreigners-sets-50-daily" rel="noopener">Kathmandu Post</a> · <a href="https://nepalmototours.com/tour/upper-mustang-motorbike-tour-from-pokhara" rel="noopener">Nepal Moto Tours</a> · <a href="https://www.aaa.com/vacation/idpapplc.html" rel="noopener">AAA IDP</a></div>
 </footer>
 
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="map.js"></script>
 </body>
 </html>
